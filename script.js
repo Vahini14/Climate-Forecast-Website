@@ -1,4 +1,4 @@
-const apiKey = "62d7575c1bd6abf981315908755ba338"; // Replace with your real OpenWeatherMap key
+const apiKey = "YOUR_API_KEY"; // Replace with your real OpenWeatherMap key
 
 function setWeatherBackground(condition) {
   const body = document.body;
@@ -48,3 +48,4 @@ function getWeather() {
       console.log("Error:", error);
     });
 }
+
